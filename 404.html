@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site temporariamente indisponível · INLAB+</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sand:#F6F3F1; --ink:#15171A; --text:#5A5556; --muted:#8C8687;
+    --red:#C11E25; --red-soft:#FBE3E3; --line:rgba(21,23,26,.10);
+    --f:"Plus Jakarta Sans","Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:var(--f); color:var(--text); background:var(--sand);
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    min-height:100vh; padding:32px 20px; position:relative; overflow:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before, body::after{
+    content:""; position:fixed; border-radius:50%; pointer-events:none; z-index:0;
+  }
+  body::before{
+    width:620px; height:620px; right:-220px; top:-240px;
+    background:radial-gradient(circle, var(--red-soft) 0%, rgba(251,227,227,0) 70%);
+  }
+  body::after{
+    width:480px; height:480px; left:-200px; bottom:-220px;
+    border:1px solid rgba(193,30,37,.12);
+  }
+  .card{
+    position:relative; z-index:1; width:100%; max-width:520px;
+    background:#fff; border-radius:28px; padding:44px 40px 40px;
+    box-shadow:0 1px 2px rgba(21,23,26,.04),0 24px 48px -28px rgba(21,23,26,.35);
+    text-align:center;
+  }
+  .logo{display:block; width:96px; height:auto; margin:0 auto 32px}
+  .icon{
+    width:56px; height:56px; border-radius:50%; background:var(--red-soft);
+    display:flex; align-items:center; justify-content:center; margin:0 auto 20px;
+  }
+  .icon svg{width:26px; height:26px}
+  h1{
+    color:var(--ink); font-weight:800; font-size:clamp(22px,5vw,28px);
+    line-height:1.2; letter-spacing:-.02em; margin-bottom:14px;
+  }
+  p{font-size:16px; line-height:1.6}
+  .divider{height:1px; background:var(--line); margin:28px 0 22px}
+  .owner{font-size:14px; color:var(--muted)}
+  .owner strong{display:block; color:var(--ink); font-size:16px; font-weight:700; margin-top:4px}
+  footer{position:relative; z-index:1; margin-top:24px; font-size:12px; color:var(--muted)}
+  @media (max-width:480px){ .card{padding:36px 24px 32px} }
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="logo" src="/assets/img/logo-completo-vermelho.svg" alt="INLAB+">
+    <div class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C11E25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/>
+      </svg>
+    </div>
+    <h1>Este site está temporariamente indisponível</h1>
+    <p>O projeto está em pausa no momento. Para retomar a publicação ou obter mais informações, entre em contato com o responsável pelo projeto.</p>
+    <div class="divider"></div>
+    <p class="owner">Responsável pelo projeto<strong>Kedson Carvalho</strong></p>
+  </main>
+</body>
+</html>
